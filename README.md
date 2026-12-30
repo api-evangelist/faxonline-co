@@ -64,5 +64,39 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fax Online is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://faxonline.co/
+Fax Online provides online fax sending, PDF preparation, delivery tracking and dedicated fax inboxes. It offers a web‑based service that lets users send faxes from browsers or mobile devices, preview PDFs, Office files and scans for free, and choose paid plans for higher volume and tracking features. Operated by Shark Intelligence ‑ FZCO in Dubai, the platform targets personal, professional and enterprise users needing reliable document transmission.
+
+**Areas:** Fax · Online · Document · Communication · SaaS
+
+## Fax Online on APIs.io
+
+Everything profiled for Fax Online is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/faxonline-co/](https://apis.io/providers/faxonline-co/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- Fax Online Automation API — Automation API for sending, preparing, and tracking faxes via the Fax Online service.
+
+_These APIs get their own pages on APIs.io at the next catalog build, and this README is re-rendered with links when they do._
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://faxonline.co/)
+- [Documentation](https://faxonline.co/mcp)
+
+## API Evangelist rating
+
+Not yet rated. See [apis.io/providers/faxonline-co/](https://apis.io/providers/faxonline-co/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Fax Online: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/faxonline-co/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
