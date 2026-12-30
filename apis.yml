@@ -1,0 +1,29 @@
+aid: faxonline-co
+name: Fax Online
+description: 'Fax Online is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/faxonline-co/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-30'
+modified: '2026-12-30'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://faxonline.co/
+- type: Documentation
+  url: https://faxonline.co/mcp
+x-submission-notes: 'OWNER SUBMISSION. MCP server only, https://faxonline.co/api/mcp: drafts, PDF preparation,
+  fax history and status. No REST API: do not invent one. From $8 a month. Shark Intelligence - FZCO (Dubai),
+  founder Alptekin Can; same operator as Fax Online, Historical, Fishing and Gardening.'
+x-submission-probe: 'probed 2026-12-30: docs 200; MCP 401 (OAuth)'
