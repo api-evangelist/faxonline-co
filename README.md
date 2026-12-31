@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fax Online provides online fax sending, PDF preparation, delivery tracking and dedicated fax inboxes. It offers a web‑based service that lets users send faxes from browsers or mobile devices, preview PDFs, Office files and scans for free, and choose paid plans for higher volume and tracking features. Operated by Shark Intelligence ‑ FZCO in Dubai, the platform targets personal, professional and enterprise users needing reliable document transmission.
+Fax Online is a cloud‑based service that enables individuals and businesses to send faxes directly from web browsers or mobile devices without needing a physical fax machine. Users can upload PDFs, Office documents, images or scanned files, preview them, and transmit them to any fax number worldwide. The platform provides real‑time delivery status, a searchable fax inbox, and integration with popular cloud storage services. Pricing starts at $8 per month for personal use, with higher‑tier plans offering increased fax volume, advanced reporting, and priority support. Operated by Shark Intelligence ‑ FZCO in Dubai, Fax Online serves personal, professional, and enterprise customers seeking reliable document transmission.
 
 **Areas:** Fax · Online · Document · Communication · SaaS
 
@@ -72,11 +72,56 @@ Fax Online provides online fax sending, PDF preparation, delivery tracking and d
 
 Everything profiled for Fax Online is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/faxonline-co/](https://apis.io/providers/faxonline-co/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
-- Fax Online Automation API — Automation API for sending, preparing, and tracking faxes via the Fax Online service.
+- [Fax Online Automation API](https://apis.io/apis/faxonline-co/faxonline-co-automation-api/) — The Automation API from Fax Online, for automation.
+- [Fax Online Sandbox API](https://apis.io/apis/faxonline-co/faxonline-co-sandbox-api/) — The Sandbox API from Fax Online, for sandbox.
 
-_These APIs get their own pages on APIs.io at the next catalog build, and this README is re-rendered with links when they do._
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Fax Online Agentic Access](https://apis.io/agentic-access/faxonline-co/faxonline-co-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AcceptedPreparation](https://apis.io/schemas/faxonline-co/faxonline-co-accepted-preparation/)
+- [FaxDraft](https://apis.io/schemas/faxonline-co/faxonline-co-fax-draft/)
+- [FaxList](https://apis.io/schemas/faxonline-co/faxonline-co-fax-list/)
+- [FaxStatus](https://apis.io/schemas/faxonline-co/faxonline-co-fax-status/)
+- [PreparationJob](https://apis.io/schemas/faxonline-co/faxonline-co-preparation-job/)
+- [UploadTarget](https://apis.io/schemas/faxonline-co/faxonline-co-upload-target/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Faxonline Co Context](https://apis.io/jsonld/faxonline-co/faxonline-co-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Fax Online API Rules](https://apis.io/rules/faxonline-co/faxonline-co-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Fax Online Authentication](https://apis.io/security/faxonline-co/faxonline-co-authentication/)
+- [Fax Online Domain Security](https://apis.io/security/faxonline-co/faxonline-co-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Fax Online Plans Pricing](https://apis.io/plans/faxonline-co/faxonline-co-plans-pricing/)
 
 ## Where to find this API
 
@@ -84,10 +129,71 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://faxonline.co/)
 - [Documentation](https://faxonline.co/mcp)
+- [API reference](https://faxonline.co/developers)
+- [Pricing](https://faxonline.co/pricing)
+- [Support](https://faxonline.co/help)
+- [Blog](https://faxonline.co/blog)
+- [Trust centre](https://faxonline.co/trust-center)
+- [Terms of service](https://faxonline.co/terms-of-use)
+- [Privacy policy](https://faxonline.co/privacy-policy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/faxonline-co/](https://apis.io/providers/faxonline-co/).
+**Kin Score 60.5** — strong · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 63.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 51.2 |
+| Access clarity | 65.5 |
+
+**Agent readiness 61.3** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | documented (partial credit) |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | quarter (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | full |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 25.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/faxonline-co/](https://apis.io/providers/faxonline-co/).
 
 ## How this profile is made
 
